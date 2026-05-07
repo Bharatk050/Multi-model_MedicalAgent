@@ -1,0 +1,15 @@
+{
+  "name": "medical-agent-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack AI-powered medical assistant using Groq, Gemini Vision, RAG, maps, and secure patient records.",
+  "scripts": {
+    "install:all": "npm.cmd install --prefix server && npm.cmd install --prefix client",
+    "dev": "concurrently \"npm.cmd run dev --prefix server\" \"npm.cmd run dev --prefix client\"",
+    "server": "npm.cmd run dev --prefix server",
+    "client": "npm.cmd run dev --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
